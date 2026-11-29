@@ -4,7 +4,7 @@
 
 ## ✦ About
 
-I like making things that make other things less annoying.
+I like making things that make other things less annoying. Currently ordering feature-spaghetti from AI restaurants when deadline is tight, while steadily improving my own software development skills! 
 
 ## ✦ Skillset
 
